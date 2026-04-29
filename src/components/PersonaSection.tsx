@@ -7,13 +7,13 @@ export function PersonaSection() {
       icon: CarFront,
       title: 'Motoristas de App',
       desc: 'Trabalhe com Uber, 99 e outros com tranquilidade. Monitore seu veículo 24h e tenha a opção de bloqueio remoto em caso de emergência.',
-      image: 'https://img.usecurling.com/p/600/400?q=uber%20driver%20in%20car&color=blue',
+      image: 'https://img.usecurling.com/p/600/400?q=rideshare%20driver%20car&color=blue',
     },
     {
       icon: Briefcase,
       title: 'Autônomos e Entregadores',
       desc: 'Proteja sua principal ferramenta de trabalho. Acompanhe rotas, histórico de viagens e garanta a segurança da sua renda diária.',
-      image: 'https://img.usecurling.com/p/600/400?q=delivery%20worker%20van&color=blue',
+      image: 'https://img.usecurling.com/p/600/400?q=delivery%20van%20fleet&color=blue',
     },
     {
       icon: ShieldCheck,

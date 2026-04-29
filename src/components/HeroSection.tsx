@@ -12,8 +12,8 @@ export function HeroSection() {
     >
       <div className="absolute inset-0 z-0">
         <img
-          src="https://img.usecurling.com/p/1600/900?q=uber%20driver%20safe%20smiling%20car&color=blue&dpr=2"
-          alt="Motorista seguro"
+          src="https://img.usecurling.com/p/1600/900?q=car%20gps%20navigation&color=blue&dpr=2"
+          alt="Monitoramento de veículo"
           className="w-full h-full object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-secondary via-secondary/90 to-transparent" />
@@ -93,8 +93,8 @@ export function HeroSection() {
         >
           <div className="absolute inset-0 bg-primary/20 rounded-2xl blur-3xl -z-10" />
           <img
-            src="https://img.usecurling.com/p/800/1000?q=smartphone%20showing%20tracking%20map%20app&color=blue&dpr=2"
-            alt="Aplicativo Mavtrack"
+            src="https://img.usecurling.com/p/800/1000?q=smartphone%20map%20app&color=blue&dpr=2"
+            alt="Aplicativo Mavtrack de rastreamento"
             className="rounded-2xl border border-white/10 shadow-2xl mx-auto w-[80%] object-cover rotate-2 hover:rotate-0 transition-transform duration-500"
           />
         </div>

@@ -39,13 +39,13 @@ export function TrustSection() {
 
           <div className="grid grid-cols-2 gap-4">
             <img
-              src="https://img.usecurling.com/p/400/400?q=uber%20driver%20smiling&color=blue"
-              alt="Motorista satisfeito"
+              src="https://img.usecurling.com/p/400/400?q=fleet%20manager%20tablet&color=blue"
+              alt="Gestão de frota pelo tablet"
               className="rounded-2xl object-cover w-full h-full shadow-lg"
             />
             <img
-              src="https://img.usecurling.com/p/400/400?q=security%20car%20protection&color=blue"
-              alt="Segurança veicular"
+              src="https://img.usecurling.com/p/400/400?q=car%20security%20smartphone&color=blue"
+              alt="Segurança veicular no celular"
               className="rounded-2xl object-cover w-full h-full shadow-lg mt-8"
             />
           </div>
