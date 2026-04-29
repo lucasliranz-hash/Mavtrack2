@@ -15,6 +15,24 @@ export function FeaturesSection() {
           </p>
         </div>
 
+        <div className="mb-20 relative rounded-2xl overflow-hidden shadow-2xl border border-gray-100 group">
+          <img
+            src="https://img.usecurling.com/p/1200/500?q=person%20using%20smartphone%20fleet%20trucks%20logistics&color=blue&dpr=2"
+            alt="Controle na palma da mão - Aplicativo Mavtrack"
+            className="w-full h-[300px] md:h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/40 to-transparent flex items-end p-6 md:p-10">
+            <div className="max-w-2xl">
+              <h3 className="text-2xl md:text-3xl font-bold text-white mb-3 drop-shadow-md">
+                Tecnologia de ponta acessível de qualquer lugar.
+              </h3>
+              <p className="text-gray-200 text-lg md:text-xl drop-shadow-sm">
+                Monitore sua frota ou veículo particular com precisão em tempo real.
+              </p>
+            </div>
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
             {

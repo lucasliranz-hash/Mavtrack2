@@ -52,10 +52,12 @@ export default function Layout() {
       >
         <div className="container mx-auto px-4 h-12 flex items-center justify-between">
           <a href="#inicio" className="flex items-center gap-2">
-            <div className="bg-primary text-white p-1.5 rounded-lg shadow-sm">
-              <Hexagon className="h-5 w-5 fill-current" />
-            </div>
-            <span className="font-bold text-xl tracking-tight text-gray-900">NexaSaaS</span>
+            <img
+              src="https://img.usecurling.com/i?q=map%20pin%20letter%20m&color=blue&shape=fill"
+              alt="Mavtrack Logo"
+              className="h-8 w-8 object-contain drop-shadow-sm"
+            />
+            <span className="font-bold text-xl tracking-tight text-secondary">Mavtrack</span>
           </a>
 
           <nav className="hidden md:flex items-center gap-8">
@@ -122,10 +124,12 @@ export default function Layout() {
         <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="bg-primary text-white p-1 rounded-md">
-                <Hexagon className="h-5 w-5 fill-current" />
-              </div>
-              <span className="font-bold text-xl tracking-tight text-gray-900">NexaSaaS</span>
+              <img
+                src="https://img.usecurling.com/i?q=map%20pin%20letter%20m&color=blue&shape=fill"
+                alt="Mavtrack Logo"
+                className="h-8 w-8 object-contain drop-shadow-sm"
+              />
+              <span className="font-bold text-xl tracking-tight text-secondary">Mavtrack</span>
             </div>
             <p className="text-sm text-gray-500 max-w-xs leading-relaxed">
               Transformando a maneira como equipes modernas trabalham, colaboram e entregam
@@ -216,7 +220,7 @@ export default function Layout() {
         </div>
 
         <div className="container mx-auto px-4 mt-16 pt-8 border-t border-gray-200 text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center">
-          <p>© {new Date().getFullYear()} NexaSaaS. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Mavtrack. Todos os direitos reservados.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-gray-900 transition-colors">
               Privacidade
