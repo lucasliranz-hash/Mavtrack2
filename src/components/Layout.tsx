@@ -76,15 +76,14 @@ export default function Layout() {
           </nav>
 
           <div className="hidden md:flex items-center gap-3">
-            <a
-              href="https://wa.me/5515996134754?text=Ol%C3%A1!%20Gostaria%20de%20assinar%20a%20Mavtrack."
-              target="_blank"
-              rel="noreferrer"
+            <Button
+              asChild
+              className="font-bold shadow-sm hover:scale-[0.98] transition-transform bg-whatsapp hover:bg-whatsapp-hover text-white"
             >
-              <Button className="font-bold shadow-sm hover:scale-[0.98] transition-transform bg-whatsapp hover:bg-whatsapp-hover text-white">
+              <a href="https://wa.me/5515996134754" target="_blank" rel="noopener noreferrer">
                 Assine via WhatsApp
-              </Button>
-            </a>
+              </a>
+            </Button>
           </div>
 
           <Sheet>
@@ -115,16 +114,19 @@ export default function Layout() {
                   ))}
                 </nav>
                 <div className="flex flex-col gap-3 mt-4">
-                  <a
-                    href="https://wa.me/5515996134754?text=Ol%C3%A1!%20Gostaria%20de%20assinar%20a%20Mavtrack."
-                    target="_blank"
-                    rel="noreferrer"
-                    className="w-full"
+                  <Button
+                    asChild
+                    className="w-full justify-center font-bold bg-whatsapp hover:bg-whatsapp-hover text-white"
                   >
-                    <Button className="w-full justify-center font-bold bg-whatsapp hover:bg-whatsapp-hover text-white">
+                    <a
+                      href="https://wa.me/5515996134754"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full"
+                    >
                       Assine via WhatsApp
-                    </Button>
-                  </a>
+                    </a>
+                  </Button>
                 </div>
               </div>
             </SheetContent>
@@ -197,7 +199,7 @@ export default function Layout() {
                 <a
                   href="https://wa.me/5515996134754"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-whatsapp transition-colors flex items-center gap-2 font-medium"
                 >
                   (15) 99613-4754
@@ -217,12 +219,15 @@ export default function Layout() {
             <p className="text-sm text-gray-400 mb-4">
               Tire suas dúvidas ou solicite a contratação direto pelo WhatsApp.
             </p>
-            <a href="https://wa.me/5515996134754" target="_blank" rel="noreferrer">
-              <Button className="w-full bg-whatsapp hover:bg-whatsapp-hover text-white font-bold shadow-sm gap-2">
+            <Button
+              asChild
+              className="w-full bg-whatsapp hover:bg-whatsapp-hover text-white font-bold shadow-sm gap-2"
+            >
+              <a href="https://wa.me/5515996134754" target="_blank" rel="noopener noreferrer">
                 <Send className="h-4 w-4" />
                 Falar com Consultor
-              </Button>
-            </a>
+              </a>
+            </Button>
           </div>
         </div>
 

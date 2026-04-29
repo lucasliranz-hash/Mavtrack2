@@ -2,9 +2,7 @@ import { Button } from '@/components/ui/button'
 import { MessageCircle } from 'lucide-react'
 
 export function FinalCtaSection() {
-  const whatsappNumber = '5515996134754'
-  const whatsappMsg = encodeURIComponent('Olá! Quero proteger meu veículo agora com a Mavtrack.')
-  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`
+  const whatsappUrl = 'https://wa.me/5515996134754'
 
   return (
     <section className="w-full py-24 px-4 bg-primary text-white relative overflow-hidden">

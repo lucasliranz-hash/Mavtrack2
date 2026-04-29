@@ -3,11 +3,7 @@ import { Badge } from '@/components/ui/badge'
 import { MessageCircle, ShieldCheck } from 'lucide-react'
 
 export function HeroSection() {
-  const whatsappNumber = '5515996134754'
-  const whatsappMsg = encodeURIComponent(
-    'Olá! Quero mais segurança para o meu veículo com a Mavtrack.',
-  )
-  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`
+  const whatsappUrl = 'https://wa.me/5515996134754'
 
   return (
     <section
