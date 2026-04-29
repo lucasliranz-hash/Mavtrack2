@@ -38,16 +38,30 @@ export function TrustSection() {
           </div>
 
           <div className="grid grid-cols-2 gap-4">
-            <img
-              src="https://img.usecurling.com/p/400/400?q=man%20using%20tablet%20near%20truck"
-              alt="Gestão de frota pelo tablet"
-              className="rounded-2xl object-cover w-full h-full shadow-lg"
-            />
-            <img
-              src="https://img.usecurling.com/p/400/400?q=person%20using%20smartphone%20in%20car"
-              alt="Segurança veicular no celular"
-              className="rounded-2xl object-cover w-full h-full shadow-lg mt-8"
-            />
+            <div className="space-y-4">
+              <img
+                src="https://img.usecurling.com/p/400/400?q=real%20truck%20highway&dpr=2"
+                alt="Caminhão"
+                className="rounded-2xl object-cover w-full aspect-square shadow-lg"
+              />
+              <img
+                src="https://img.usecurling.com/p/400/400?q=black%20gps%20tracker%20device&dpr=2"
+                alt="Rastreador GPS Mavtrack"
+                className="rounded-2xl object-cover w-full aspect-square shadow-lg"
+              />
+            </div>
+            <div className="space-y-4 mt-8">
+              <img
+                src="https://img.usecurling.com/p/400/400?q=white%20cars%20street&dpr=2"
+                alt="Carros"
+                className="rounded-2xl object-cover w-full aspect-square shadow-lg"
+              />
+              <img
+                src="https://img.usecurling.com/p/400/400?q=motorcycle%20parked&dpr=2"
+                alt="Motocicleta"
+                className="rounded-2xl object-cover w-full aspect-square shadow-lg"
+              />
+            </div>
           </div>
         </div>
 

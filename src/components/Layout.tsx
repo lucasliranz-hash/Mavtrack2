@@ -7,7 +7,16 @@ import {
   SheetTitle,
   SheetDescription,
 } from '@/components/ui/sheet'
-import { Menu, Twitter, Instagram, Linkedin, Send } from 'lucide-react'
+import {
+  Menu,
+  Twitter,
+  Instagram,
+  Linkedin,
+  Send,
+  ShieldCheck,
+  MapPin,
+  Smartphone,
+} from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { cn } from '@/lib/utils'
 
@@ -81,7 +90,7 @@ export default function Layout() {
               className="font-bold shadow-sm hover:scale-[0.98] transition-transform bg-whatsapp hover:bg-whatsapp-hover text-white"
             >
               <a href="https://wa.me/5515996134754" target="_blank" rel="noopener noreferrer">
-                Assine via WhatsApp
+                Fale com um Especialista
               </a>
             </Button>
           </div>
@@ -124,7 +133,7 @@ export default function Layout() {
                       rel="noopener noreferrer"
                       className="w-full"
                     >
-                      Assine via WhatsApp
+                      Fale com um Especialista
                     </a>
                   </Button>
                 </div>
@@ -231,15 +240,37 @@ export default function Layout() {
           </div>
         </div>
 
-        <div className="container mx-auto px-4 mt-16 pt-8 border-t border-white/10 text-sm text-gray-400 flex flex-col md:flex-row justify-between items-center">
-          <p>© {new Date().getFullYear()} Mavtrack. Todos os direitos reservados.</p>
-          <div className="flex gap-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white transition-colors">
-              Políticas de Privacidade
-            </a>
-            <a href="#" className="hover:text-white transition-colors">
-              Termos de Uso
-            </a>
+        <div className="container mx-auto px-4 mt-12 pt-8 border-t border-white/10 text-sm text-gray-400">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 text-center md:text-left">
+            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
+              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <ShieldCheck className="w-5 h-5" />
+              </div>
+              SEUS DADOS PROTEGIDOS
+            </div>
+            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
+              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <MapPin className="w-5 h-5" />
+              </div>
+              COBERTURA NACIONAL
+            </div>
+            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
+              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <Smartphone className="w-5 h-5" />
+              </div>
+              TECNOLOGIA AVANÇADA
+            </div>
+          </div>
+          <div className="flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8">
+            <p>© {new Date().getFullYear()} Mavtrack. Todos os direitos reservados.</p>
+            <div className="flex gap-6 mt-4 md:mt-0">
+              <a href="#" className="hover:text-white transition-colors">
+                Políticas de Privacidade
+              </a>
+              <a href="#" className="hover:text-white transition-colors">
+                Termos de Uso
+              </a>
+            </div>
           </div>
         </div>
       </footer>
