@@ -33,7 +33,7 @@ export function FeaturesSection() {
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-2xl transform rotate-3 scale-105 z-0" />
             <img
-              src="https://img.usecurling.com/p/800/600?q=fleet%20management%20dashboard&color=blue&dpr=2"
+              src="https://img.usecurling.com/p/800/600?q=laptop%20with%20map%20on%20desk&dpr=2"
               alt="Interface de rastreamento de veículos"
               className="relative z-10 rounded-2xl shadow-xl w-full object-cover aspect-video md:aspect-[4/3] border border-gray-100"
             />
