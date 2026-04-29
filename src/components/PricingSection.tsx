@@ -64,7 +64,7 @@ export function PricingSection() {
               </div>
             </div>
 
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="w-full">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="w-full">
               <Button className="w-full h-14 shadow-lg font-bold text-base bg-whatsapp hover:bg-whatsapp-hover text-white transition-all hover:-translate-y-1 gap-2">
                 <MessageCircle className="w-5 h-5" />
                 Quero proteger meu veículo agora

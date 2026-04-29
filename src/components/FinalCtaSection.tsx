@@ -20,7 +20,7 @@ export function FinalCtaSection() {
           agora mesmo e rode com tranquilidade.
         </p>
         <div className="flex justify-center">
-          <a href={whatsappUrl} target="_blank" rel="noreferrer">
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
             <Button
               size="lg"
               className="h-14 px-10 text-lg font-bold shadow-xl hover:-translate-y-1 transition-all bg-whatsapp text-white hover:bg-whatsapp-hover w-full sm:w-auto gap-2"
