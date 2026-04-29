@@ -1,12 +1,17 @@
-/* Home Page - Replace this page layout, components, content, behavior with what you want and translate to the language of the user */
-const Index = () => {
+import { HeroSection } from '@/components/HeroSection'
+import { FeaturesSection } from '@/components/FeaturesSection'
+import { TestimonialsSection } from '@/components/TestimonialsSection'
+import { PricingSection } from '@/components/PricingSection'
+import { FaqSection } from '@/components/FaqSection'
+
+export default function Index() {
   return (
-    <div className="container mx-auto py-8 px-4">
-      <h1 className="text-3xl font-bold mb-6">
-        This is a example page ready to be rewritten with your own content
-      </h1>
+    <div className="flex flex-col items-center w-full min-h-screen bg-white">
+      <HeroSection />
+      <FeaturesSection />
+      <TestimonialsSection />
+      <PricingSection />
+      <FaqSection />
     </div>
   )
 }
-
-export default Index
