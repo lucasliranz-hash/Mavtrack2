@@ -9,13 +9,14 @@ import {
 } from '@/components/ui/sheet'
 import {
   Menu,
-  Twitter,
+  Facebook,
   Instagram,
   Linkedin,
-  Send,
-  ShieldCheck,
   MapPin,
+  ShieldCheck,
   Smartphone,
+  Phone,
+  Mail,
 } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { cn } from '@/lib/utils'
@@ -33,36 +34,37 @@ export default function Layout() {
 
   const navLinks = [
     { name: 'Início', href: '#inicio' },
-    { name: 'Para Você', href: '#para-voce' },
     { name: 'Funcionalidades', href: '#funcionalidades' },
-    { name: 'Preços', href: '#precos' },
-    { name: 'FAQ', href: '#faq' },
+    { name: 'Para Quem É', href: '#para-quem' },
+    { name: 'Planos', href: '#planos' },
   ]
 
+  const whatsappUrl = 'https://wa.me/5515996134754'
+
   return (
-    <div className="flex min-h-screen flex-col font-sans selection:bg-primary/20">
+    <div className="flex min-h-screen flex-col font-sans selection:bg-[#003B73]/20">
       <header
         className={cn(
           'fixed top-0 z-50 w-full transition-all duration-300 border-b',
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md border-gray-200 shadow-sm py-2'
-            : 'bg-secondary border-transparent py-4',
+            ? 'bg-white shadow-md border-gray-200 py-3'
+            : 'bg-[#003B73] border-transparent py-4',
         )}
       >
-        <div className="container mx-auto px-4 h-12 flex items-center justify-between">
-          <a href="#inicio" className="flex items-center gap-2">
-            <img
-              src="https://img.usecurling.com/i?q=map%20pin%20letter%20m&color=blue&shape=fill"
-              alt="Mavtrack Logo"
+        <div className="container mx-auto px-4 flex items-center justify-between">
+          <a href="#inicio" className="flex items-center gap-2 group">
+            <div
               className={cn(
-                'h-8 w-8 object-contain drop-shadow-sm transition-all',
-                isScrolled ? '' : 'brightness-200',
+                'w-10 h-10 rounded-lg flex items-center justify-center font-bold text-xl',
+                isScrolled ? 'bg-[#003B73] text-white' : 'bg-white text-[#003B73]',
               )}
-            />
+            >
+              M
+            </div>
             <span
               className={cn(
-                'font-bold text-xl tracking-tight transition-colors',
-                isScrolled ? 'text-secondary' : 'text-white',
+                'font-extrabold text-2xl tracking-tight transition-colors',
+                isScrolled ? 'text-[#003B73]' : 'text-white',
               )}
             >
               Mavtrack
@@ -75,8 +77,8 @@ export default function Layout() {
                 key={link.name}
                 href={link.href}
                 className={cn(
-                  'text-sm font-semibold transition-colors hover:text-primary',
-                  isScrolled ? 'text-gray-700' : 'text-gray-200',
+                  'text-sm font-semibold transition-colors hover:text-[#00A859]',
+                  isScrolled ? 'text-gray-700' : 'text-gray-100',
                 )}
               >
                 {link.name}
@@ -84,13 +86,13 @@ export default function Layout() {
             ))}
           </nav>
 
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden md:flex items-center gap-4">
             <Button
               asChild
-              className="font-bold shadow-sm hover:scale-[0.98] transition-transform bg-whatsapp hover:bg-whatsapp-hover text-white"
+              className="font-bold shadow-md hover:scale-105 transition-transform bg-whatsapp hover:bg-whatsapp-hover text-white px-6 rounded-md"
             >
-              <a href="https://wa.me/5515996134754" target="_blank" rel="noopener noreferrer">
-                Fale com um Especialista
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                Fale Conosco
               </a>
             </Button>
           </div>
@@ -100,40 +102,35 @@ export default function Layout() {
               <Button
                 variant="ghost"
                 size="icon"
-                className={isScrolled ? 'text-gray-700' : 'text-white'}
+                className={isScrolled ? 'text-gray-900' : 'text-white'}
               >
-                <Menu className="h-6 w-6" />
+                <Menu className="h-7 w-7" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[300px]">
+            <SheetContent side="right" className="w-[300px] bg-white">
               <SheetTitle className="sr-only">Menu de Navegação</SheetTitle>
               <SheetDescription className="sr-only">
-                Acesse os links de navegação da página
+                Navegue pelas seções da página.
               </SheetDescription>
-              <div className="flex flex-col gap-6 mt-8">
-                <nav className="flex flex-col gap-4">
+              <div className="flex flex-col gap-8 mt-10">
+                <nav className="flex flex-col gap-6">
                   {navLinks.map((link) => (
                     <a
                       key={link.name}
                       href={link.href}
-                      className="text-lg font-medium text-gray-800 hover:text-primary"
+                      className="text-lg font-bold text-gray-800 hover:text-[#003B73]"
                     >
                       {link.name}
                     </a>
                   ))}
                 </nav>
-                <div className="flex flex-col gap-3 mt-4">
+                <div className="pt-6 border-t border-gray-100">
                   <Button
                     asChild
-                    className="w-full justify-center font-bold bg-whatsapp hover:bg-whatsapp-hover text-white"
+                    className="w-full justify-center font-bold bg-whatsapp hover:bg-whatsapp-hover text-white h-12"
                   >
-                    <a
-                      href="https://wa.me/5515996134754"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full"
-                    >
-                      Fale com um Especialista
+                    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                      Fale Conosco
                     </a>
                   </Button>
                 </div>
@@ -143,132 +140,139 @@ export default function Layout() {
         </div>
       </header>
 
-      <main className="flex-1">
+      <main className="flex-1 w-full mt-0">
         <Outlet />
       </main>
 
-      <footer className="bg-secondary text-gray-300 border-t border-secondary/80 py-16 mt-auto">
-        <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <img
-                src="https://img.usecurling.com/i?q=map%20pin%20letter%20m&color=blue&shape=fill"
-                alt="Mavtrack Logo"
-                className="h-8 w-8 object-contain drop-shadow-sm brightness-200"
-              />
-              <span className="font-bold text-xl tracking-tight text-white">Mavtrack</span>
-            </div>
-            <p className="text-sm text-gray-400 max-w-xs leading-relaxed">
-              Proteção e tecnologia para o seu veículo. Tranquilidade para você rodar com segurança
-              todos os dias.
-            </p>
-            <div className="flex gap-4 pt-2">
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Instagram className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Linkedin className="h-5 w-5" />
-              </a>
-            </div>
-          </div>
-
-          <div>
-            <h4 className="font-semibold text-white mb-4">Navegação</h4>
-            <ul className="space-y-3 text-sm text-gray-400">
-              <li>
-                <a href="#inicio" className="hover:text-primary transition-colors">
-                  Início
-                </a>
-              </li>
-              <li>
-                <a href="#para-voce" className="hover:text-primary transition-colors">
-                  Para Quem É
-                </a>
-              </li>
-              <li>
-                <a href="#funcionalidades" className="hover:text-primary transition-colors">
-                  Funcionalidades
-                </a>
-              </li>
-              <li>
-                <a href="#precos" className="hover:text-primary transition-colors">
-                  Preços
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-semibold text-white mb-4">Contato</h4>
-            <ul className="space-y-3 text-sm text-gray-400">
-              <li>
+      <footer className="bg-[#002B54] text-white pt-20 pb-10 border-t-4 border-[#00A859]">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div className="space-y-6">
+              <div className="flex items-center gap-2">
+                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center font-bold text-xl text-[#002B54]">
+                  M
+                </div>
+                <span className="font-extrabold text-2xl tracking-tight">Mavtrack</span>
+              </div>
+              <p className="text-gray-300 text-sm leading-relaxed max-w-sm">
+                Soluções avançadas em rastreamento veicular. Tecnologia, segurança e confiança para
+                o seu patrimônio.
+              </p>
+              <div className="flex gap-4">
                 <a
-                  href="https://wa.me/5515996134754"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-whatsapp transition-colors flex items-center gap-2 font-medium"
+                  href="#"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
                 >
-                  (15) 99613-4754
+                  <Facebook className="h-5 w-5" />
                 </a>
-              </li>
-              <li>
-                <span>contato@mavtrack.com.br</span>
-              </li>
-              <li>
-                <span>Sorocaba, SP</span>
-              </li>
-            </ul>
+                <a
+                  href="#"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
+                >
+                  <Instagram className="h-5 w-5" />
+                </a>
+                <a
+                  href="#"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
+                >
+                  <Linkedin className="h-5 w-5" />
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h4 className="font-bold text-lg mb-6 border-b border-white/20 pb-2 inline-block">
+                Navegação
+              </h4>
+              <ul className="space-y-4 text-sm text-gray-300 font-medium">
+                <li>
+                  <a href="#inicio" className="hover:text-white transition-colors">
+                    Início
+                  </a>
+                </li>
+                <li>
+                  <a href="#funcionalidades" className="hover:text-white transition-colors">
+                    Benefícios
+                  </a>
+                </li>
+                <li>
+                  <a href="#planos" className="hover:text-white transition-colors">
+                    Planos e Preços
+                  </a>
+                </li>
+                <li>
+                  <a href="#para-quem" className="hover:text-white transition-colors">
+                    Para Quem É
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="font-bold text-lg mb-6 border-b border-white/20 pb-2 inline-block">
+                Contato
+              </h4>
+              <ul className="space-y-4 text-sm text-gray-300">
+                <li className="flex items-start gap-3">
+                  <Phone className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white transition-colors"
+                  >
+                    (15) 99613-4754
+                  </a>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Mail className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <span>contato@mavtrack.com.br</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <MapPin className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <span>Sorocaba, SP - Brasil</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="font-bold text-lg mb-6 border-b border-white/20 pb-2 inline-block">
+                Certificações
+              </h4>
+              <div className="flex flex-col gap-4">
+                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-lg border border-white/10">
+                  <ShieldCheck className="w-6 h-6 text-[#00A859]" />
+                  <div className="text-sm">
+                    <p className="font-bold">Dados Protegidos</p>
+                    <p className="text-xs text-gray-400">Segurança SSL 256 bits</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-lg border border-white/10">
+                  <MapPin className="w-6 h-6 text-[#00A859]" />
+                  <div className="text-sm">
+                    <p className="font-bold">Cobertura Nacional</p>
+                    <p className="text-xs text-gray-400">Sinal em todo o Brasil</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-lg border border-white/10">
+                  <Smartphone className="w-6 h-6 text-[#00A859]" />
+                  <div className="text-sm">
+                    <p className="font-bold">Homologado</p>
+                    <p className="text-xs text-gray-400">Equipamentos certificados</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div>
-            <h4 className="font-semibold text-white mb-4">Atendimento</h4>
-            <p className="text-sm text-gray-400 mb-4">
-              Tire suas dúvidas ou solicite a contratação direto pelo WhatsApp.
-            </p>
-            <Button
-              asChild
-              className="w-full bg-whatsapp hover:bg-whatsapp-hover text-white font-bold shadow-sm gap-2"
-            >
-              <a href="https://wa.me/5515996134754" target="_blank" rel="noopener noreferrer">
-                <Send className="h-4 w-4" />
-                Falar com Consultor
-              </a>
-            </Button>
-          </div>
-        </div>
-
-        <div className="container mx-auto px-4 mt-12 pt-8 border-t border-white/10 text-sm text-gray-400">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 text-center md:text-left">
-            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
-              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
-                <ShieldCheck className="w-5 h-5" />
-              </div>
-              SEUS DADOS PROTEGIDOS
-            </div>
-            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
-              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
-                <MapPin className="w-5 h-5" />
-              </div>
-              COBERTURA NACIONAL
-            </div>
-            <div className="flex items-center justify-center md:justify-start gap-3 text-white font-medium">
-              <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
-                <Smartphone className="w-5 h-5" />
-              </div>
-              TECNOLOGIA AVANÇADA
-            </div>
-          </div>
-          <div className="flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8">
-            <p>© {new Date().getFullYear()} Mavtrack. Todos os direitos reservados.</p>
-            <div className="flex gap-6 mt-4 md:mt-0">
-              <a href="#" className="hover:text-white transition-colors">
-                Políticas de Privacidade
-              </a>
+          <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400 text-center md:text-left">
+            <p>© {new Date().getFullYear()} Mavtrack Rastreamento. Todos os direitos reservados.</p>
+            <div className="flex gap-6">
               <a href="#" className="hover:text-white transition-colors">
                 Termos de Uso
+              </a>
+              <a href="#" className="hover:text-white transition-colors">
+                Política de Privacidade
               </a>
             </div>
           </div>

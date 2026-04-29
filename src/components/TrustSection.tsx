@@ -1,75 +1,69 @@
-import { Card, CardContent } from '@/components/ui/card'
+import { Car, Truck, Bike, Users } from 'lucide-react'
 
 export function TrustSection() {
-  const testimonials = [
-    {
-      name: 'Carlos S.',
-      role: 'Motorista de App',
-      text: 'Trabalho na rua o dia todo e a insegurança era grande. Desde que instalei o rastreador Mavtrack, dirijo muito mais tranquilo sabendo que posso bloquear o carro pelo celular.',
-    },
-    {
-      name: 'Ana T.',
-      role: 'Entregadora',
-      text: 'A instalação foi super rápida e o aplicativo é muito fácil. Já precisei consultar o histórico de rotas para comprovar uma entrega e funcionou perfeitamente.',
-    },
-    {
-      name: 'Roberto M.',
-      role: 'Dono de Frota',
-      text: 'Controlar as 3 vans da minha pequena empresa ficou muito mais simples. Consigo ver onde cada motorista está. O custo-benefício é excelente.',
-    },
-  ]
-
   const categories = [
     {
-      title: 'Carros de Passeio e App',
-      desc: 'Proteção essencial para o uso diário e segurança para motoristas de aplicativos.',
-    },
-    {
-      title: 'Caminhões e Frotas',
-      desc: 'Monitoramento em tempo real para controle logístico e proteção de cargas.',
+      title: 'Carros de Passeio',
+      desc: 'Proteção para o seu dia a dia e segurança total para sua família.',
+      img: 'https://img.usecurling.com/p/600/400?q=sedan%20car%20street',
+      icon: Car,
     },
     {
       title: 'Motocicletas',
-      desc: 'Rastreamento discreto e preciso para evitar roubos e furtos na cidade.',
+      desc: 'Rastreamento discreto e preciso para evitar roubos na cidade.',
+      img: 'https://img.usecurling.com/p/600/400?q=motorcycle%20city',
+      icon: Bike,
+    },
+    {
+      title: 'Caminhões',
+      desc: 'Monitoramento contínuo para segurança da carga e do motorista.',
+      img: 'https://img.usecurling.com/p/600/400?q=truck%20highway',
+      icon: Truck,
+    },
+    {
+      title: 'Gestão de Frotas',
+      desc: 'Controle logístico avançado para empresas de todos os tamanhos.',
+      img: 'https://img.usecurling.com/p/600/400?q=fleet%20vans%20logistics',
+      icon: Users,
     },
   ]
 
   return (
-    <section className="w-full py-24 px-4 bg-secondary text-white">
+    <section id="para-quem" className="w-full py-20 px-4 bg-gray-50">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Quem usa nossa tecnologia, trabalha com mais tranquilidade
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#003B73]">
+            Soluções para todos os tipos de veículos
           </h2>
-          <p className="text-lg text-gray-300 leading-relaxed">
-            Nossa plataforma atende diferentes necessidades com a mesma eficiência. Sem complicação,
-            apenas resultados reais de segurança.
+          <p className="text-lg text-gray-600">
+            Nossa plataforma é adaptável para diferentes perfis e necessidades.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((cat, i) => (
-            <div key={i} className="p-6 bg-white/5 border border-white/10 rounded-2xl">
-              <h3 className="text-xl font-bold text-primary mb-3">{cat.title}</h3>
-              <p className="text-gray-300 leading-relaxed">{cat.desc}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {testimonials.map((testimonial, i) => (
-            <Card
+            <div
               key={i}
-              className="bg-white/10 border-white/10 backdrop-blur-sm hover:bg-white/15 transition-colors"
+              className="group relative overflow-hidden rounded-xl bg-white border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col"
             >
-              <CardContent className="pt-8">
-                <p className="text-gray-200 mb-8 italic leading-relaxed">"{testimonial.text}"</p>
-                <div className="flex flex-col">
-                  <h4 className="font-bold text-white">{testimonial.name}</h4>
-                  <p className="text-sm text-gray-400">{testimonial.role}</p>
+              <div className="h-48 overflow-hidden relative">
+                <div className="absolute inset-0 bg-[#003B73]/20 group-hover:bg-transparent transition-colors z-10" />
+                <img
+                  src={cat.img}
+                  alt={cat.title}
+                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-6 flex-1 flex flex-col">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="p-2 bg-[#003B73]/10 text-[#003B73] rounded-md">
+                    <cat.icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900">{cat.title}</h3>
                 </div>
-              </CardContent>
-            </Card>
+                <p className="text-sm text-gray-600 leading-relaxed">{cat.desc}</p>
+              </div>
+            </div>
           ))}
         </div>
       </div>
