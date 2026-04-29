@@ -20,15 +20,16 @@ export function FinalCtaSection() {
           agora mesmo e rode com tranquilidade.
         </p>
         <div className="flex justify-center">
-          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-            <Button
-              size="lg"
-              className="h-14 px-10 text-lg font-bold shadow-xl hover:-translate-y-1 transition-all bg-whatsapp text-white hover:bg-whatsapp-hover w-full sm:w-auto gap-2"
-            >
+          <Button
+            asChild
+            size="lg"
+            className="w-full sm:w-auto h-14 px-10 text-lg font-bold shadow-xl hover:-translate-y-1 transition-all bg-[#25D366] text-white hover:bg-[#1DA851] gap-2"
+          >
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
               <MessageCircle className="w-6 h-6" />
               Falar no WhatsApp
-            </Button>
-          </a>
+            </a>
+          </Button>
         </div>
       </div>
     </section>

@@ -51,20 +51,16 @@ export function HeroSection() {
             className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto animate-fade-in-up"
             style={{ animationDelay: '300ms' }}
           >
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto"
+            <Button
+              asChild
+              size="lg"
+              className="w-full sm:w-auto h-14 px-8 text-lg font-bold shadow-xl bg-[#25D366] hover:bg-[#1DA851] text-white gap-2 transition-transform hover:-translate-y-1"
             >
-              <Button
-                size="lg"
-                className="h-14 px-8 text-lg font-bold shadow-xl bg-whatsapp hover:bg-whatsapp-hover text-white w-full gap-2 transition-transform hover:-translate-y-1"
-              >
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-6 h-6" />
                 Proteger meu veículo agora
-              </Button>
-            </a>
+              </a>
+            </Button>
           </div>
 
           <div

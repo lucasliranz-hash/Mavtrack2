@@ -10,7 +10,11 @@ export function FloatingWhatsApp() {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-16 h-16 bg-whatsapp text-white rounded-full shadow-2xl hover:scale-110 hover:bg-whatsapp-hover transition-all duration-300 animate-fade-in-up"
+      className="fixed right-6 z-50 flex items-center justify-center w-16 h-16 bg-[#25D366] text-white rounded-full shadow-2xl hover:scale-110 hover:bg-[#1DA851] transition-all duration-300 animate-fade-in-up"
+      style={{
+        bottom: 'calc(1.5rem + env(safe-area-inset-bottom, 0px))',
+        WebkitTapHighlightColor: 'transparent',
+      }}
       aria-label="Falar conosco no WhatsApp"
     >
       <MessageCircle className="w-8 h-8" />
