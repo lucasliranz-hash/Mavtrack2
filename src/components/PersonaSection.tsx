@@ -1,25 +1,18 @@
-import { CarFront, Briefcase, ShieldCheck } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 
 export function PersonaSection() {
   const personas = [
     {
-      icon: CarFront,
       title: 'Motoristas de App',
       desc: 'Trabalhe com Uber, 99 e outros com tranquilidade. Monitore seu veículo 24h e tenha a opção de bloqueio remoto em caso de emergência.',
-      image: 'https://img.usecurling.com/p/600/400?q=taxi%20driver%20in%20car',
     },
     {
-      icon: Briefcase,
       title: 'Autônomos e Entregadores',
       desc: 'Proteja sua principal ferramenta de trabalho. Acompanhe rotas, histórico de viagens e garanta a segurança da sua renda diária.',
-      image: 'https://img.usecurling.com/p/600/400?q=delivery%20van%20on%20street',
     },
     {
-      icon: ShieldCheck,
       title: 'Uso Particular',
       desc: 'Mais segurança para sua família. Saiba exatamente onde seu carro está e receba alertas de movimentação suspeita direto no celular.',
-      image: 'https://img.usecurling.com/p/600/400?q=family%20driving%20car',
     },
   ]
 
@@ -40,22 +33,11 @@ export function PersonaSection() {
           {personas.map((persona, i) => (
             <Card
               key={i}
-              className="overflow-hidden border-gray-100 shadow-md hover:shadow-xl transition-all duration-300 group"
+              className="border-gray-200 shadow-sm hover:shadow-md transition-all duration-300"
             >
-              <div className="h-48 overflow-hidden relative">
-                <img
-                  src={persona.image}
-                  alt={persona.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-secondary/80 to-transparent" />
-                <div className="absolute bottom-4 left-4 flex items-center gap-2 text-white">
-                  <persona.icon className="w-6 h-6 text-primary" />
-                  <h3 className="text-xl font-bold">{persona.title}</h3>
-                </div>
-              </div>
-              <CardContent className="pt-6">
-                <p className="text-gray-600 leading-relaxed">{persona.desc}</p>
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold text-secondary mb-4">{persona.title}</h3>
+                <p className="text-gray-600 leading-relaxed text-lg">{persona.desc}</p>
               </CardContent>
             </Card>
           ))}
