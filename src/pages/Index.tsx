@@ -1,5 +1,5 @@
 import { HeroSection } from '@/components/HeroSection'
-import { ProblemSection } from '@/components/ProblemSection'
+import { PersonaSection } from '@/components/PersonaSection'
 import { FeaturesSection } from '@/components/FeaturesSection'
 import { TrustSection } from '@/components/TrustSection'
 import { PricingSection } from '@/components/PricingSection'
@@ -12,7 +12,7 @@ export default function Index() {
   return (
     <div className="flex flex-col items-center w-full min-h-screen bg-white">
       <HeroSection />
-      <ProblemSection />
+      <PersonaSection />
       <FeaturesSection />
       <TrustSection />
       <PricingSection />

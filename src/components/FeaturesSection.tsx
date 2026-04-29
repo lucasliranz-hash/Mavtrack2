@@ -1,83 +1,87 @@
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import { MapPin, Route, Gauge, BellRing, Lock, Smartphone } from 'lucide-react'
+import { Card, CardContent } from '@/components/ui/card'
+import { MapPin, ShieldAlert, Smartphone, PowerOff, Route, Clock } from 'lucide-react'
 
 export function FeaturesSection() {
   return (
     <section id="funcionalidades" className="w-full py-24 px-4 bg-white">
       <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-secondary">
-            Com a Mavtrack você tem controle total na palma da mão
-          </h2>
-          <p className="text-lg text-gray-600 leading-relaxed">
-            Mais do que rastreamento, entregamos uma plataforma completa para garantir a segurança e
-            eficiência do seu veículo.
-          </p>
-        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-secondary leading-tight">
+              Tecnologia de ponta para a sua <span className="text-primary">segurança</span>
+            </h2>
+            <p className="text-lg text-gray-600 leading-relaxed mb-8">
+              O rastreador Mavtrack oferece tudo que você precisa para proteger seu veículo e
+              gerenciar suas rotas, através de um aplicativo intuitivo e em português.
+            </p>
+            <ul className="space-y-4">
+              {[
+                'Acesso simultâneo em múltiplos dispositivos',
+                'Atualizações de posição a cada poucos segundos',
+                'Cobertura nacional via rede móvel',
+              ].map((item, i) => (
+                <li key={i} className="flex items-center gap-3 text-gray-700 font-medium">
+                  <div className="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                    <div className="w-2 h-2 rounded-full bg-primary" />
+                  </div>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
 
-        <div className="mb-20 relative rounded-2xl overflow-hidden shadow-2xl border border-gray-100 group">
-          <img
-            src="https://img.usecurling.com/p/1200/500?q=driver%20holding%20smartphone%20with%20tracking%20map&color=blue&dpr=2"
-            alt="Controle na palma da mão - Aplicativo Mavtrack"
-            className="w-full h-[300px] md:h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/40 to-transparent flex items-end p-6 md:p-10">
-            <div className="max-w-2xl">
-              <h3 className="text-2xl md:text-3xl font-bold text-white mb-3 drop-shadow-md">
-                Tecnologia de ponta acessível de qualquer lugar.
-              </h3>
-              <p className="text-gray-200 text-lg md:text-xl drop-shadow-sm">
-                Monitore sua frota ou veículo particular com precisão em tempo real.
-              </p>
-            </div>
+          <div className="relative">
+            <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent rounded-2xl transform rotate-3 scale-105 z-0" />
+            <img
+              src="https://img.usecurling.com/p/800/600?q=person%20holding%20smartphone%20tracking%20interface&color=blue&dpr=2"
+              alt="Pessoa usando o aplicativo Mavtrack"
+              className="relative z-10 rounded-2xl shadow-xl w-full object-cover aspect-video md:aspect-[4/3] border border-gray-100"
+            />
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {[
             {
               icon: MapPin,
-              title: 'Localização em tempo real',
-              desc: 'Saiba exatamente onde o seu veículo está a qualquer momento com atualizações precisas.',
+              title: 'Rastreamento em Tempo Real',
+              desc: 'Acompanhe a exata localização do seu veículo no mapa 24 horas por dia, 7 dias por semana.',
             },
             {
-              icon: Route,
-              title: 'Histórico de rotas',
-              desc: 'Consulte os trajetos realizados, paradas e distâncias percorridas nos últimos dias.',
-            },
-            {
-              icon: Gauge,
-              title: 'Controle de velocidade',
-              desc: 'Monitore se o veículo está trafegando dentro dos limites de velocidade estabelecidos.',
-            },
-            {
-              icon: BellRing,
-              title: 'Alertas de movimento',
-              desc: 'Receba notificações no celular se o veículo for ligado ou se mover sem sua autorização.',
-            },
-            {
-              icon: Lock,
-              title: 'Opção de bloqueio do veículo',
-              desc: 'Em caso de emergência ou roubo, envie um comando para bloquear o funcionamento do motor.',
+              icon: PowerOff,
+              title: 'Bloqueio Remoto',
+              desc: 'Em caso de roubo ou furto, corte o funcionamento do motor do veículo com um clique no aplicativo.',
             },
             {
               icon: Smartphone,
-              title: 'Acesso via celular ou computador',
-              desc: 'Gerencie seu veículo facilmente pelo nosso aplicativo intuitivo ou pela plataforma web.',
+              title: 'Aplicativo Exclusivo',
+              desc: 'Plataforma leve, fácil de usar e disponível para Android e iOS, colocando o controle nas suas mãos.',
+            },
+            {
+              icon: ShieldAlert,
+              title: 'Alertas de Ignição',
+              desc: 'Seja notificado imediatamente no celular caso o seu veículo seja ligado sem a sua permissão.',
+            },
+            {
+              icon: Route,
+              title: 'Histórico de Rotas',
+              desc: 'Consulte os trajetos feitos pelo veículo, com ruas, horários e locais de parada dos últimos dias.',
+            },
+            {
+              icon: Clock,
+              title: 'Cerca Virtual',
+              desc: 'Defina áreas de segurança no mapa. Se o veículo sair dessa área, você receberá um alerta na hora.',
             },
           ].map((feature, i) => (
             <Card
               key={i}
-              className="border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 group bg-white overflow-hidden relative"
+              className="border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 hover:border-primary/30 group bg-white"
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-              <CardHeader className="relative z-10 pb-4">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary transition-colors duration-300">
-                  <feature.icon className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
+              <CardContent className="p-6">
+                <div className="w-14 h-14 rounded-xl bg-gray-50 flex items-center justify-center mb-5 group-hover:bg-primary group-hover:scale-110 transition-all duration-300">
+                  <feature.icon className="w-7 h-7 text-secondary group-hover:text-white transition-colors" />
                 </div>
-                <CardTitle className="text-xl font-bold text-secondary">{feature.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="relative z-10">
+                <h3 className="text-xl font-bold text-secondary mb-3">{feature.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{feature.desc}</p>
               </CardContent>
             </Card>

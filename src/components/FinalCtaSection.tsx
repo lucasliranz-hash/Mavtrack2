@@ -13,11 +13,11 @@ export function FinalCtaSection() {
 
       <div className="container mx-auto max-w-4xl text-center relative z-10">
         <h2 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight text-white">
-          Não espere acontecer para se proteger
+          Proteja seu veículo e sua ferramenta de trabalho
         </h2>
         <p className="text-lg md:text-xl text-white/90 mb-10 max-w-2xl mx-auto font-medium">
-          Mais segurança para o seu patrimônio e tranquilidade para o seu trabalho. Fale conosco
-          hoje mesmo.
+          Rastreamento profissional, sem fidelidade e com instalação rápida. Fale com nossa equipe
+          agora mesmo e rode com tranquilidade.
         </p>
         <div className="flex justify-center">
           <a href={whatsappUrl} target="_blank" rel="noreferrer">

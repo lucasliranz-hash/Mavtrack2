@@ -2,9 +2,7 @@ import { MessageCircle } from 'lucide-react'
 
 export function FloatingWhatsApp() {
   const whatsappNumber = '5515996134754'
-  const whatsappMsg = encodeURIComponent(
-    'Olá! Gostaria de mais informações sobre o rastreamento da Mavtrack.',
-  )
+  const whatsappMsg = encodeURIComponent('Olá! Gostaria de proteger meu veículo com a Mavtrack.')
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`
 
   return (

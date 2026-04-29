@@ -25,7 +25,7 @@ export function PricingSection() {
           <div className="flex-1 p-8 md:p-10 border-b md:border-b-0 md:border-r border-gray-100">
             <h3 className="text-2xl font-bold text-secondary mb-2">Plano Rastreador</h3>
             <p className="text-gray-500 mb-8">
-              Tudo que você precisa para a segurança do seu veículo.
+              Ideal para motoristas de aplicativo, autônomos e uso particular.
             </p>
 
             <ul className="space-y-4">
