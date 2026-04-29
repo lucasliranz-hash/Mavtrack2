@@ -70,7 +70,7 @@ export function HeroSection() {
         >
           <div className="absolute inset-0 bg-gradient-to-t from-secondary to-transparent z-10 bottom-0 h-1/3 pointer-events-none rounded-xl" />
           <img
-            src="https://img.usecurling.com/p/1200/700?q=smartphone%20tracking%20map%20truck%20logistics&color=blue&dpr=2"
+            src="https://img.usecurling.com/p/1200/700?q=driver%20in%20modern%20car%20using%20smartphone%20gps&color=blue&dpr=2"
             alt="Aplicativo de Rastreamento Mavtrack no Celular e Veículo"
             className="rounded-xl w-full object-cover border border-white/10 aspect-video md:aspect-[21/9]"
           />

@@ -17,7 +17,7 @@ export function FeaturesSection() {
 
         <div className="mb-20 relative rounded-2xl overflow-hidden shadow-2xl border border-gray-100 group">
           <img
-            src="https://img.usecurling.com/p/1200/500?q=person%20using%20smartphone%20fleet%20trucks%20logistics&color=blue&dpr=2"
+            src="https://img.usecurling.com/p/1200/500?q=driver%20holding%20smartphone%20with%20tracking%20map&color=blue&dpr=2"
             alt="Controle na palma da mão - Aplicativo Mavtrack"
             className="w-full h-[300px] md:h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
           />

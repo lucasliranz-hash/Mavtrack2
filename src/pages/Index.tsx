@@ -1,6 +1,7 @@
 import { HeroSection } from '@/components/HeroSection'
 import { ProblemSection } from '@/components/ProblemSection'
 import { FeaturesSection } from '@/components/FeaturesSection'
+import { TrustSection } from '@/components/TrustSection'
 import { PricingSection } from '@/components/PricingSection'
 import { HowItWorksSection } from '@/components/HowItWorksSection'
 import { FaqSection } from '@/components/FaqSection'
@@ -13,6 +14,7 @@ export default function Index() {
       <HeroSection />
       <ProblemSection />
       <FeaturesSection />
+      <TrustSection />
       <PricingSection />
       <HowItWorksSection />
       <FaqSection />

@@ -26,7 +26,7 @@ export function ProblemSection() {
           <div className="order-2 lg:order-1 relative">
             <div className="absolute inset-0 bg-gradient-to-tr from-red-500/10 to-transparent rounded-2xl transform -rotate-3 scale-105 z-0" />
             <img
-              src="https://img.usecurling.com/p/800/800?q=stolen%20vehicle%20security%20risk%20dark&color=black&dpr=2"
+              src="https://img.usecurling.com/p/800/800?q=worried%20driver%20car%20breakdown%20stress&color=gray&dpr=2"
               alt="Riscos de segurança veicular e roubo"
               className="relative z-10 rounded-2xl shadow-xl w-full object-cover aspect-square md:aspect-[4/3] border border-gray-200"
             />
