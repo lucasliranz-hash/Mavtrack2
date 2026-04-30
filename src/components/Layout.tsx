@@ -34,21 +34,21 @@ export default function Layout() {
 
   const navLinks = [
     { name: 'Início', href: '#inicio' },
-    { name: 'Funcionalidades', href: '#funcionalidades' },
-    { name: 'Para Quem É', href: '#para-quem' },
+    { name: 'Benefícios', href: '#beneficios' },
     { name: 'Planos', href: '#planos' },
+    { name: 'Como Funciona', href: '#como-funciona' },
   ]
 
   const whatsappUrl = 'https://wa.me/5515996134754'
 
   return (
-    <div className="flex min-h-screen flex-col font-sans selection:bg-[#003B73]/20">
+    <div className="flex min-h-screen flex-col font-sans selection:bg-[#1E6BFF]/20">
       <header
         className={cn(
           'fixed top-0 z-50 w-full transition-all duration-300 border-b',
           isScrolled
             ? 'bg-white shadow-sm border-gray-100 py-3'
-            : 'bg-[#003B73] border-transparent py-4',
+            : 'bg-[#0B1F3A] border-transparent py-4',
         )}
       >
         <div className="container mx-auto px-4 flex items-center justify-between">
@@ -56,7 +56,7 @@ export default function Layout() {
             <div
               className={cn(
                 'w-10 h-10 rounded-lg flex items-center justify-center font-bold text-xl transition-colors',
-                isScrolled ? 'bg-[#003B73] text-white' : 'bg-white text-[#003B73]',
+                isScrolled ? 'bg-[#1E6BFF] text-white' : 'bg-[#1E6BFF] text-white',
               )}
             >
               M
@@ -64,7 +64,7 @@ export default function Layout() {
             <span
               className={cn(
                 'font-extrabold text-2xl tracking-tight transition-colors',
-                isScrolled ? 'text-[#003B73]' : 'text-white',
+                isScrolled ? 'text-[#0B1F3A]' : 'text-white',
               )}
             >
               Mavtrack
@@ -77,8 +77,10 @@ export default function Layout() {
                 key={link.name}
                 href={link.href}
                 className={cn(
-                  'text-sm font-semibold transition-colors hover:text-[#00A859]',
-                  isScrolled ? 'text-gray-600 hover:text-[#003B73]' : 'text-gray-100',
+                  'text-sm font-bold transition-colors',
+                  isScrolled
+                    ? 'text-gray-600 hover:text-[#1E6BFF]'
+                    : 'text-gray-200 hover:text-white',
                 )}
               >
                 {link.name}
@@ -92,7 +94,7 @@ export default function Layout() {
               className="font-bold shadow-md hover:-translate-y-0.5 transition-all bg-[#25D366] hover:bg-[#1DA851] text-white px-6 rounded-lg"
             >
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                Fale Conosco
+                👉 Falar no WhatsApp agora
               </a>
             </Button>
           </div>
@@ -118,7 +120,7 @@ export default function Layout() {
                     <a
                       key={link.name}
                       href={link.href}
-                      className="text-lg font-bold text-gray-800 hover:text-[#003B73]"
+                      className="text-lg font-bold text-[#0B1F3A] hover:text-[#1E6BFF]"
                     >
                       {link.name}
                     </a>
@@ -130,7 +132,7 @@ export default function Layout() {
                     className="w-full justify-center font-bold bg-[#25D366] hover:bg-[#1DA851] text-white h-12 rounded-lg"
                   >
                     <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                      Fale Conosco
+                      👉 Falar no WhatsApp agora
                     </a>
                   </Button>
                 </div>
@@ -144,38 +146,38 @@ export default function Layout() {
         <Outlet />
       </main>
 
-      <footer className="bg-[#002B54] text-white pt-24 pb-12 border-t-4 border-[#00A859]">
+      <footer className="bg-[#0B1F3A] text-white pt-24 pb-12 border-t-4 border-[#1E6BFF]">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div className="space-y-6">
               <div className="flex items-center gap-2">
-                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center font-bold text-xl text-[#002B54]">
+                <div className="w-10 h-10 rounded-lg bg-[#1E6BFF] flex items-center justify-center font-bold text-xl text-white">
                   M
                 </div>
                 <span className="font-extrabold text-2xl tracking-tight">Mavtrack</span>
               </div>
-              <p className="text-blue-100 text-sm leading-relaxed max-w-sm">
+              <p className="text-gray-300 text-sm leading-relaxed max-w-sm">
                 Soluções avançadas em rastreamento veicular. Tecnologia, segurança e confiança para
                 o seu patrimônio.
               </p>
               <div className="flex gap-4">
                 <a
                   href="#"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1E6BFF] transition-colors"
                   aria-label="Facebook"
                 >
                   <Facebook className="h-5 w-5" />
                 </a>
                 <a
                   href="#"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1E6BFF] transition-colors"
                   aria-label="Instagram"
                 >
                   <Instagram className="h-5 w-5" />
                 </a>
                 <a
                   href="#"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#00A859] transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1E6BFF] transition-colors"
                   aria-label="LinkedIn"
                 >
                   <Linkedin className="h-5 w-5" />
@@ -185,14 +187,14 @@ export default function Layout() {
 
             <div>
               <h4 className="font-bold text-lg mb-6 text-white">Navegação</h4>
-              <ul className="space-y-4 text-sm text-blue-100 font-medium">
+              <ul className="space-y-4 text-sm text-gray-300 font-medium">
                 <li>
                   <a href="#inicio" className="hover:text-white transition-colors">
                     Início
                   </a>
                 </li>
                 <li>
-                  <a href="#funcionalidades" className="hover:text-white transition-colors">
+                  <a href="#beneficios" className="hover:text-white transition-colors">
                     Benefícios
                   </a>
                 </li>
@@ -202,8 +204,8 @@ export default function Layout() {
                   </a>
                 </li>
                 <li>
-                  <a href="#para-quem" className="hover:text-white transition-colors">
-                    Para Quem É
+                  <a href="#como-funciona" className="hover:text-white transition-colors">
+                    Como Funciona
                   </a>
                 </li>
               </ul>
@@ -211,9 +213,9 @@ export default function Layout() {
 
             <div>
               <h4 className="font-bold text-lg mb-6 text-white">Contato</h4>
-              <ul className="space-y-4 text-sm text-blue-100">
+              <ul className="space-y-4 text-sm text-gray-300">
                 <li className="flex items-start gap-3">
-                  <Phone className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <Phone className="w-5 h-5 text-[#25D366] shrink-0" />
                   <a
                     href={whatsappUrl}
                     target="_blank"
@@ -224,11 +226,11 @@ export default function Layout() {
                   </a>
                 </li>
                 <li className="flex items-start gap-3">
-                  <Mail className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <Mail className="w-5 h-5 text-[#1E6BFF] shrink-0" />
                   <span>contato@mavtrack.com.br</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-[#00A859] shrink-0" />
+                  <MapPin className="w-5 h-5 text-[#1E6BFF] shrink-0" />
                   <span>Sorocaba, SP - Brasil</span>
                 </li>
               </ul>
@@ -237,32 +239,29 @@ export default function Layout() {
             <div>
               <h4 className="font-bold text-lg mb-6 text-white">Certificações</h4>
               <div className="flex flex-col gap-4">
-                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-xl border border-white/5">
-                  <ShieldCheck className="w-6 h-6 text-[#00A859]" />
+                <div className="flex items-center gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                  <ShieldCheck className="w-6 h-6 text-[#1E6BFF]" />
                   <div className="text-sm">
                     <p className="font-bold text-white">Seus Dados Protegidos</p>
-                    <p className="text-xs text-blue-200">Segurança SSL 256 bits</p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-xl border border-white/5">
-                  <MapPin className="w-6 h-6 text-[#00A859]" />
+                <div className="flex items-center gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                  <MapPin className="w-6 h-6 text-[#1E6BFF]" />
                   <div className="text-sm">
                     <p className="font-bold text-white">Cobertura Nacional</p>
-                    <p className="text-xs text-blue-200">Sinal em todo o Brasil</p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3 bg-[#001D38] p-3 rounded-xl border border-white/5">
-                  <Smartphone className="w-6 h-6 text-[#00A859]" />
+                <div className="flex items-center gap-3 bg-white/5 p-3 rounded-xl border border-white/5">
+                  <Smartphone className="w-6 h-6 text-[#1E6BFF]" />
                   <div className="text-sm">
                     <p className="font-bold text-white">Tecnologia Avançada</p>
-                    <p className="text-xs text-blue-200">Equipamentos de ponta</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-blue-200 text-center md:text-left">
+          <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400 text-center md:text-left">
             <p>© {new Date().getFullYear()} Mavtrack Rastreamento. Todos os direitos reservados.</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-white transition-colors">

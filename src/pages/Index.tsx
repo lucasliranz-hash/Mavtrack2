@@ -1,9 +1,8 @@
 import { HeroSection } from '@/components/HeroSection'
+import { PainPointSection } from '@/components/PainPointSection'
 import { FeaturesSection } from '@/components/FeaturesSection'
-import { TrustSection } from '@/components/TrustSection'
-import { HowItWorksSection } from '@/components/HowItWorksSection'
 import { PricingSection } from '@/components/PricingSection'
-import { FaqSection } from '@/components/FaqSection'
+import { HowItWorksSection } from '@/components/HowItWorksSection'
 import { FinalCtaSection } from '@/components/FinalCtaSection'
 import { FloatingWhatsApp } from '@/components/FloatingWhatsApp'
 
@@ -11,11 +10,10 @@ export default function Index() {
   return (
     <div className="flex flex-col items-center w-full min-h-screen bg-white">
       <HeroSection />
+      <PainPointSection />
       <FeaturesSection />
-      <TrustSection />
-      <HowItWorksSection />
       <PricingSection />
-      <FaqSection />
+      <HowItWorksSection />
       <FinalCtaSection />
       <FloatingWhatsApp />
     </div>

@@ -36,20 +36,20 @@ export default {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         primary: {
-          DEFAULT: '#003B73',
+          DEFAULT: '#1E6BFF',
           foreground: '#FFFFFF',
         },
         secondary: {
-          DEFAULT: '#f8f9fa',
-          foreground: '#1a1a1a',
+          DEFAULT: '#0B1F3A',
+          foreground: '#FFFFFF',
         },
         accent: {
-          DEFAULT: '#00A859',
+          DEFAULT: '#1E6BFF',
           foreground: '#FFFFFF',
         },
         whatsapp: {
           DEFAULT: '#25D366',
-          hover: '#128C7E',
+          hover: '#1DA851',
           foreground: '#FFFFFF',
         },
         destructive: {

@@ -1,48 +1,43 @@
-import { MessageCircle, CalendarCheck, Smartphone } from 'lucide-react'
+import { MessageCircle, CalendarDays, Rocket } from 'lucide-react'
 
 export function HowItWorksSection() {
   return (
-    <section className="w-full py-24 px-4 bg-gray-50 border-t border-gray-100">
+    <section id="como-funciona" className="w-full py-24 px-4 bg-white border-b border-gray-100">
       <div className="container mx-auto max-w-5xl">
-        <div className="text-center mb-16 md:mb-24">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#003B73]">Como começar?</h2>
-          <p className="text-lg text-gray-600">
-            Três passos simples para ter o controle do seu veículo.
-          </p>
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-[#0B1F3A]">
+            Como funciona?
+          </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
-          <div className="hidden md:block absolute top-[4.5rem] left-[16%] right-[16%] h-0.5 bg-gray-200 -z-10"></div>
+          <div className="hidden md:block absolute top-[3.5rem] left-[16%] right-[16%] h-1 bg-gray-100 -z-10 rounded-full"></div>
 
           {[
             {
-              step: '01',
-              title: 'Fala no WhatsApp',
-              desc: 'Tire suas dúvidas e solicite a contratação direto com nossa equipe.',
+              step: '1',
+              title: 'Clique no WhatsApp',
               icon: MessageCircle,
             },
             {
-              step: '02',
-              title: 'Agenda instalação',
-              desc: 'Marcamos o melhor dia e horário para instalar o rastreador no seu veículo.',
-              icon: CalendarCheck,
+              step: '2',
+              title: 'Agende a instalação',
+              icon: CalendarDays,
             },
             {
-              step: '03',
-              title: 'Começa a usar pelo celular',
-              desc: 'Tudo pronto! Você já pode monitorar e controlar seu veículo pelo app.',
-              icon: Smartphone,
+              step: '3',
+              title: 'Comece a usar no mesmo dia',
+              icon: Rocket,
             },
           ].map((item, i) => (
             <div key={i} className="flex flex-col items-center text-center relative group">
-              <div className="w-20 h-20 rounded-2xl bg-white border-2 border-gray-200 shadow-sm flex items-center justify-center text-[#003B73] mb-6 relative z-10 group-hover:border-[#003B73] transition-colors duration-300">
-                <item.icon className="w-8 h-8" />
-                <div className="absolute -top-3 -right-3 w-8 h-8 bg-[#00A859] text-white rounded-full flex items-center justify-center font-bold border-2 border-white shadow-sm">
+              <div className="w-24 h-24 rounded-full bg-white border-4 border-[#1E6BFF]/20 shadow-sm flex items-center justify-center text-[#1E6BFF] mb-6 relative z-10 group-hover:border-[#1E6BFF] transition-colors duration-300">
+                <item.icon className="w-10 h-10" />
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#0B1F3A] text-white rounded-full flex items-center justify-center font-bold border-2 border-white">
                   {item.step}
                 </div>
               </div>
-              <h3 className="text-xl font-bold mb-3 text-gray-900">{item.title}</h3>
-              <p className="text-gray-600 px-4 leading-relaxed">{item.desc}</p>
+              <h3 className="text-xl font-bold text-[#0B1F3A] max-w-[200px]">{item.title}</h3>
             </div>
           ))}
         </div>
