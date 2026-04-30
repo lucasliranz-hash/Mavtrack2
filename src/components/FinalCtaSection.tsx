@@ -5,19 +5,19 @@ export function FinalCtaSection() {
   const whatsappUrl = 'https://wa.me/5515996134754'
 
   return (
-    <section className="w-full py-24 px-4 bg-secondary text-white relative overflow-hidden border-t border-white/10">
-      <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-[600px] h-[600px] bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+    <section className="w-full py-24 px-4 bg-[#003B73] text-white relative overflow-hidden border-t border-white/10">
+      <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-[600px] h-[600px] bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
-      <div className="container mx-auto max-w-4xl text-center relative z-10 border border-white/10 bg-white/5 backdrop-blur-md rounded-3xl p-10 md:p-16 shadow-2xl">
+      <div className="container mx-auto max-w-4xl text-center relative z-10 border border-white/10 bg-[#002B54]/50 backdrop-blur-md rounded-3xl p-10 md:p-16 shadow-2xl">
         <div className="flex justify-center mb-6">
-          <ShieldCheck className="w-16 h-16 text-primary" />
+          <ShieldCheck className="w-16 h-16 text-[#00A859]" />
         </div>
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 tracking-tight text-white uppercase">
           PROTEJA HOJE.
           <br className="md:hidden" />
-          <span className="text-primary md:ml-2">TENHA TRANQUILIDADE SEMPRE.</span>
+          <span className="text-blue-300 md:ml-2">TENHA TRANQUILIDADE SEMPRE.</span>
         </h2>
-        <p className="text-lg text-gray-300 mb-10 max-w-2xl mx-auto font-medium leading-relaxed">
+        <p className="text-lg text-blue-100 mb-10 max-w-2xl mx-auto font-medium leading-relaxed">
           Fale com nossa equipe especializada e garanta a segurança do seu veículo e do seu
           patrimônio agora mesmo.
         </p>

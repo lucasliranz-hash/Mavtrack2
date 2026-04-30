@@ -35,9 +35,9 @@ export function FeaturesSection() {
   ]
 
   return (
-    <section id="funcionalidades" className="w-full py-20 px-4 bg-white border-b border-gray-100">
+    <section id="funcionalidades" className="w-full py-24 px-4 bg-white border-b border-gray-100">
       <div className="container mx-auto max-w-6xl">
-        <div className="text-center mb-16 max-w-3xl mx-auto">
+        <div className="text-center mb-20 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#003B73]">
             Tecnologia de Ponta a Serviço da sua Segurança
           </h2>
@@ -50,9 +50,9 @@ export function FeaturesSection() {
           {features.map((feature, i) => (
             <div
               key={i}
-              className="flex flex-col p-8 rounded-xl bg-gray-50 border border-gray-200 hover:shadow-lg transition-all duration-300 group"
+              className="flex flex-col p-8 rounded-2xl bg-white border border-gray-100 hover:border-[#003B73]/20 hover:shadow-lg transition-all duration-300 group"
             >
-              <div className="w-14 h-14 rounded-lg bg-[#003B73]/10 flex items-center justify-center text-[#003B73] mb-6 group-hover:bg-[#003B73] group-hover:text-white transition-colors">
+              <div className="w-14 h-14 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center text-[#003B73] mb-6 group-hover:bg-[#003B73] group-hover:text-white transition-colors">
                 <feature.icon className="w-7 h-7" />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">{feature.title}</h3>
