@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button'
 import { ShieldCheck, Zap, Clock, ThumbsUp } from 'lucide-react'
+import heroImage from '../assets/chatgpt-image-30-de-abr.de-2026-17_19_43-fba8d.png'
 
 export function HeroSection() {
   const whatsappUrl = 'https://wa.me/5515996134754'
@@ -63,14 +64,14 @@ export function HeroSection() {
           </div>
 
           <div
-            className="flex-1 w-full max-w-md lg:max-w-none flex justify-center lg:justify-end animate-fade-in-up relative mt-8 lg:mt-0"
+            className="flex-1 w-full flex justify-center lg:justify-end animate-fade-in-up relative mt-12 lg:mt-0"
             style={{ animationDelay: '400ms' }}
           >
-            <div className="absolute inset-0 bg-[#1E6BFF]/20 blur-3xl rounded-full transform scale-150" />
+            <div className="absolute inset-0 bg-[#1E6BFF]/20 blur-3xl rounded-full transform scale-125" />
             <img
-              src="https://img.usecurling.com/p/600/1000?q=smartphone%20real%20map%20utility%20van"
-              alt="Aplicativo de Rastreamento no Celular"
-              className="relative z-10 w-full max-w-[260px] md:max-w-[320px] rounded-[2.5rem] border-[8px] border-gray-900 shadow-2xl object-cover"
+              src={heroImage}
+              alt="Mavtrack Rastreamento - Aplicativo e Veículo"
+              className="relative z-10 w-full max-w-[500px] lg:max-w-[600px] rounded-2xl shadow-2xl object-cover"
             />
           </div>
         </div>
