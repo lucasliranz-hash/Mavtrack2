@@ -15,14 +15,14 @@ export function HeroSection() {
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
           <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-[1.1] animate-fade-in-up">
-              Não fique sem seu veículo: proteja e acompanhe em tempo real
+              Se roubarem seu veículo hoje, você faz o quê?
             </h1>
 
             <p
               className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed max-w-2xl animate-fade-in-up"
               style={{ animationDelay: '100ms' }}
             >
-              Veja seu veículo pelo celular, receba alertas e tenha controle total onde estiver.
+              Proteja, acompanhe e tenha controle total direto do seu celular
             </p>
 
             <div
@@ -68,7 +68,7 @@ export function HeroSection() {
           >
             <div className="absolute inset-0 bg-[#1E6BFF]/20 blur-3xl rounded-full transform scale-150" />
             <img
-              src="https://img.usecurling.com/p/600/1000?q=smartphone%20gps%20tracking%20map&color=blue"
+              src="https://img.usecurling.com/p/600/1000?q=smartphone%20real%20map%20utility%20van"
               alt="Aplicativo de Rastreamento no Celular"
               className="relative z-10 w-full max-w-[260px] md:max-w-[320px] rounded-[2.5rem] border-[8px] border-gray-900 shadow-2xl object-cover"
             />

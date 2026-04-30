@@ -2,18 +2,15 @@ import { AlertTriangle } from 'lucide-react'
 
 export function PainPointSection() {
   return (
-    <section className="w-full py-20 px-4 bg-gray-50 border-b border-gray-100">
-      <div className="container mx-auto max-w-4xl text-center">
-        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-red-100 text-red-600 mb-8">
+    <section className="w-full py-16 md:py-24 px-4 bg-gray-50 border-b border-gray-100 flex justify-center text-center relative">
+      <div className="container mx-auto max-w-4xl relative z-10">
+        <div className="inline-flex items-center justify-center p-4 bg-amber-100 text-amber-600 rounded-full mb-6 shadow-sm">
           <AlertTriangle className="w-8 h-8" />
         </div>
-        <h2 className="text-3xl md:text-4xl font-extrabold text-[#0B1F3A] mb-6 leading-tight">
-          Se você depende do seu veículo, não pode correr esse risco
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-[#0B1F3A] leading-tight max-w-3xl mx-auto">
+          Quem depende do veículo pra trabalhar não pode correr o risco de ficar sem ele nem por um
+          dia.
         </h2>
-        <p className="text-xl text-gray-700 leading-relaxed">
-          Ficar sem o veículo significa parar de trabalhar e perder dinheiro. Hoje, com o aumento de
-          roubos e furtos, ter controle não é mais opcional.
-        </p>
       </div>
     </section>
   )

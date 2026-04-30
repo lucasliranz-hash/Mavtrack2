@@ -30,10 +30,20 @@ export function PricingSection() {
                 </li>
               ))}
             </ul>
+
+            <div className="mt-4 pt-6 border-t border-gray-100">
+              <p className="text-sm text-gray-500 font-medium flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-[#25D366]"></span>
+                Usado por motoristas e transportadores no dia a dia
+              </p>
+            </div>
           </div>
 
           <div className="w-full lg:w-[350px] bg-[#0B1F3A] p-8 flex flex-col items-center justify-center text-center">
             <div className="w-full space-y-6">
+              <div className="bg-[#1E6BFF]/20 text-blue-200 text-xs font-bold uppercase tracking-wider py-1.5 px-4 rounded-full inline-block mb-2">
+                Mais barato que um dia parado
+              </div>
               <div>
                 <span className="text-blue-200 font-medium text-sm uppercase tracking-wider block mb-1">
                   Adesão
@@ -56,7 +66,7 @@ export function PricingSection() {
               className="w-full mt-10 h-14 text-base font-bold bg-[#25D366] hover:bg-[#1DA851] text-white transition-all hover:-translate-y-1 rounded-xl shadow-lg"
             >
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                👉 Quero proteger meu veículo
+                👉 Falar no WhatsApp agora
               </a>
             </Button>
           </div>
